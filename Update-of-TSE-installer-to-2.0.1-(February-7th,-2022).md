@@ -1,5 +1,3 @@
-# Update of TSE installer to 2.0.1 (February 7th, 2022)
-
 ## Manual Actions
 EFSA has released a new installer for the TSE reporting tool
 due to [security issues](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-44832)
