@@ -23,7 +23,7 @@ _For users that have older systems than Windows 10, verify that your computer is
 
 4. Open the extracted folder and check that it contains:
 
-   * 2 folders named _**config**_ and _**jre1.8.0.221**_ (_**jre1.8.0.221_x86**_ if you installed the 32-bit version)
+   * 1 folder named _**config**_.
    * 1 executable file _**TSE.exe**_.
 
 
@@ -31,13 +31,69 @@ _For users that have older systems than Windows 10, verify that your computer is
     <img src="images/install2.png" alt="Image"/>
 </p>
 
+5. * **Java SE Runtime Environment**:\
+Due to the new [Oracle Technology Network License Agreement](https://www.oracle.com/downloads/licenses/javase-license1.html)
+for Oracle Java SE,
+we can no longer distribute the JRE with the external installer.
+The user has to follow the instructions below how to download the appropriate Java SE Runtime Environment 8u221 (JRE)
+based on your operating system (32-bit or 64bit) and extract it.
 
-5. Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection.
+   * Open the [**Oracle create account**](https://profile.oracle.com/myprofile/account/create-account.jspx) webpage,
+   to create an Oracle account and log in.
+   ![Create your Oracle Account](images/create-your-oracle-account.png)
+   * Next, navigate to the
+   [Java SE 8 Archive Downloads (JDK 8u211 and later)](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html)
+   * Search inside the page for the
+   `Java SE Runtime Environment 8u221`
+   ![Oracle JRE 8u221 download](images/oracle-jre-8u221-download_Marked.png)
+   * Once you find it, download the appropriate version
+     * **32-bit** `jre-8u221-windows-i586.tar.gz`
+     * **64-bit** `jre-8u221-windows-x64.tar.gz`
+   * Accept the license agreement
+   ![Oracle JRE 8u221 download - Licenese Agreement](images/oracle-jre-8u221-download-license-lightbox_Marked.png)
+    * If the webpage prompts you to enter your credentials, do so.
+   The download should start, afterwards, automatically.
+   * Copy the file
+   from the folder where you downloaded it,
+   into your EFSA TSE Reporting Tool folder.
+   ![JRE compressed file in TSE folder](images/jre64.png)
+   * Using a file extraction program (WinRAR, 7zip, etc.),
+     * Extract the contents of the file you downloaded
+       * `jre-8u221-windows-i586.tar.gz` or
+       * `jre-8u221-windows-x64.tar.gz`
+       ![Extract tar.gz to folder](images/jre-unzip.png)
+       * The extraction process will create a `.tar` file
+     * Again, use the extraction program on the `.tar` file
+     and extract its contents
+     ![Extract tar to folder](images/jre-tar-unzip.png)
+       * This will generate a folder named `jre1.8.0_221`
+       ![JRE 64-bit folder](images/unzip-all.png)
+       * You can delete the files named `jre-8u221-windows-x64.tar.gz`
+       and `jre-8u221-windows-x64.tar`. The final result
+       will be:
+       ![JRE 64-bit folder](images/tse-64-final.png)
+       * If you downloaded the 32-bit version,
+       rename the folder to `jre1.8.0_221_x86` and delete the files
+       named `jre-8u221-windows-i586.tar.gz`
+       and `jre-8u221-windows-i586.tar`. The final result
+       will be:
+       ![JRE 32-bit folder](images/tse-32-final.png)
+   * **File extraction program**:
+   Required to extract the content of
+   the TSE Reporting Tool and
+   Java SE file,
+   named
+    * *jre-8u221-windows-i586.tar.gz* or
+    * *jre-8u221-windows-x64.tar.gz*
+   (e.g. 7zip, WinRAR etc.)
 
-6. The program will automatically open at the end of the installation. If, instead, you experience a connection issue and the download is blocked, first of all check your internet connection. If you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, the issue might be caused by the proxy configuration in your network. In this case please check the proxy configuration, as described [here](ProxyConfiguration). After the proxy configuration is performed, restart from step 5 by clicking on 'TSE.exe'.
+
+6. Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection.
+
+7. The program will automatically open at the end of the installation. If, instead, you experience a connection issue and the download is blocked, first of all check your internet connection. If you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, the issue might be caused by the proxy configuration in your network. In this case please check the proxy configuration, as described [here](ProxyConfiguration). After the proxy configuration is performed, restart from step 5 by clicking on 'TSE.exe'.
 
 
-7. The program will automatically open at the end of the installation showing the 'Preferences' window as shown below:
+8. The program will automatically open at the end of the installation showing the 'Preferences' window as shown below:
 
 
 <p align="center">
@@ -47,7 +103,7 @@ _For users that have older systems than Windows 10, verify that your computer is
 
    If no errors are shown, then continue to the [First Configuration](First-Configuration) section.
 
-8. If the following error message appears after launching the application the reason could be that you do not own
+9. If the following error message appears after launching the application the reason could be that you do not own
 admin rights in the system. In this case please ask for support to IT administrators in your organisation.
 
 
