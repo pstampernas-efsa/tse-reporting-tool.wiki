@@ -15,7 +15,7 @@ already locally stored in the tool, follow the steps below:
   - Download the latest installer zip file, depending on whether you are using the 32-bit or 64-bit version:
       - If `jre1.8.0_221` folder download **[64-bit](https://github.com/openefsa/tse-reporting-tool/releases/latest/download/EFSA-TSE-data-submission-tool-installer-win-64bit.zip)**
       - If `jre1.8.0_221_x86` folder download **[32-bit](https://github.com/openefsa/tse-reporting-tool/releases/latest/download/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)**
-      
+
     ![Step 2](images/step2.png)
 
   - Delete the `TSE.exe` file and `jre1.8.0_221` or `jre1.8.0_221_x86` folder:
@@ -82,9 +82,9 @@ already locally stored in the tool, follow the steps below:
   the TSE Reporting Tool and
   Java SE file,
   named
-   - *jre-8u221-windows-i586.tar.gz* or
-   - *jre-8u221-windows-x64.tar.gz*
-  (e.g. 7zip, WinRAR etc.)
+    - *jre-8u221-windows-i586.tar.gz* or
+    - *jre-8u221-windows-x64.tar.gz* (e.g. 7zip, WinRAR etc.)
+
 
   - Launch the `TSE.exe` to get the latest version of the TSE tool.
 
