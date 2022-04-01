@@ -55,7 +55,7 @@ We kindly ask the users to follow the instructions below to install the most upd
 12. If you downloaded the 32-bit version, rename the folder to `jre1.8.0_221_x86` and delete the files named `jre-8u221-windows-i586.tar.gz` and `jre-8u221-windows-i586.tar`. At the end of the process, your main folder should contain two folders (config and jre1.8.0_221_x86), as well as the TSE.exe file:
 ![JRE 32-bit folder](images/tse-32-final.png)
 
-**Run the TSE Reporting Tool**
+### Run the TSE Reporting Tool
 
 1. Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection.
 
