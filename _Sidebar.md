@@ -1,5 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 * [Home](https://github.com/openefsa/tse-reporting-tool/wiki)
+* [Requirements](Requirements)
 * [Disclaimer](https://github.com/openefsa/tse-reporting-tool/wiki/Disclaimer)
 * [Tool Installation](https://github.com/openefsa/tse-reporting-tool/wiki/Tool-Installation)
   * [External users without TSE installation](https://github.com/openefsa/tse-reporting-tool/wiki/External-users)
