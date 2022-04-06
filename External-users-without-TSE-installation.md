@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-## Installation process for EFSA's external users – New user  
+## Manual Actions  
 The TSE reporting tool allows countries to submit and edit their surveillance data on TSEs and automatically upload them into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) as XML data files.
 
 We kindly ask the users to follow the instructions below to install the most updated version of the reporting tool.
@@ -32,7 +32,6 @@ We kindly ask the users to follow the instructions below to install the most upd
     <img src="images/FIRSTPAGE.PNG" alt="Image"/>
 </p>
 
-### Java SE Runtime Environment
 
 6. Before proceeding in the next steps, please make sure you have checked the necessary list in the [Requirements Page](Requirements), in order to successfully install the Java Runtime Environment (JRE).
 
@@ -52,33 +51,28 @@ We kindly ask the users to follow the instructions below to install the most upd
 
        ![JRE 64-bit folder](images/tse-64-final.png)
 
-12. If you downloaded the 32-bit version, rename the folder to `jre1.8.0_221_x86` and delete the files named `jre-8u221-windows-i586.tar.gz` and `jre-8u221-windows-i586.tar`. At the end of the process, your main folder should contain two folders (config and jre1.8.0_221_x86), as well as the TSE.exe file:
-![JRE 32-bit folder](images/tse-32-final.png)
+       If you downloaded the 32-bit version, rename the folder to `jre1.8.0_221_x86` and delete the files named `jre-8u221-windows-i586.tar.gz` and `jre-8u221-windows-i586.tar`. At the end of the process, your main folder should contain two folders (config and jre1.8.0_221_x86), as well as the TSE.exe file:
 
-### Run the TSE Reporting Tool
+       ![JRE 32-bit folder](images/tse-32-final.png)
 
-1. Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection.
+12.	Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection
 
-2. The program will automatically open at the end of the installation. If, instead, you experience a connection issue and the download is blocked, first of all check your internet connection. If you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, the issue might be caused by the proxy configuration in your network. In this case please check the proxy configuration, as described [here](ProxyConfiguration). After the proxy configuration is performed, restart from step 5 by clicking on 'TSE.exe'.
+13.	The program will automatically open at the end of the installation. If the installation is blocked:
+  - Please check your internet connection.
+  -	If you use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, please check the proxy configuration, as described [here](https://github.com/pstampernas-efsa/tse-reporting-tool/wiki/ProxyConfiguration). After the proxy configuration is performed, restart from **step 12** by clicking on 'TSE.exe'.
 
+14.	The program will automatically open at the end of the installation showing the 'Preferences' window as shown below:
 
-3. The program will automatically open at the end of the installation showing the 'Preferences' window as shown below:
+  <p align="center">
+      <img src="images/install3.png" alt="Image"/>
+  </p>
 
+  - If no errors are shown, then continue to the [First Configuration](First-Configuration) section.
+  - If the following error message appears after launching the application the reason could be that you do not own admin rights in the system. In this case, please ask for support to IT administrators in your organisation.
 
-<p align="center">
-    <img src="images/install3.png" alt="Image"/>
-</p>
-
-
-   If no errors are shown, then continue to the [First Configuration](First-Configuration) section.
-
-4. If the following error message appears after launching the application the reason could be that you do not own
-admin rights in the system. In this case please ask for support to IT administrators in your organisation.
-
-
-<p align="center">
-    <img src="images/install4.png" alt="Image"/>
-</p>
+  <p align="center">
+      <img src="images/install4.png" alt="Image"/>
+  </p>
 
 
 _Note that the application shall always be launched from the **TSE.exe** file in order to allow the system to check for updates._

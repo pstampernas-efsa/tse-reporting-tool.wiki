@@ -14,45 +14,45 @@ EFSA has released a new installer for the TSE reporting tool for Oracle Java SE.
 
   ![Step 2](images/step2.png)
 
-3.  Delete the `TSE.exe` file and `jre1.8.0_221` or `jre1.8.0_221_x86` folder:
+3. Delete the `TSE.exe` file and `jre1.8.0_221` or `jre1.8.0_221_x86` folder:
 
   ![Step 3](images/step3.png)
 
-4. Extract the contents of the zip file you have downloaded:
+4. Extract the contents of the installer zip file you have downloaded:
 
   ![Step 4](images/step4.png)
-  - Select **Yes to All**
+5. Select **Yes to All**
+
   ![Step 5](images/step5.png)
 
     and the folder should look like:
 
   ![Step 5 final](images/step5final.png)
 
-### Download Java SE Runtime Environment (JRE)
+6. Before proceeding in the next steps, please make sure you have checked the necessary list in the [Requirements Page](Requirements), in order to successfully install the Java Runtime Environment (JRE).
+7.	Copy the JRE file that you downloaded into your EFSA TSE Reporting Tool folder.
 
-5. Before proceeding in the next steps, please make sure you have checked the necessary list in the [Requirements Page](Requirements), in order to successfully install the Java Runtime Environment (JRE).
-6. Copy the JRE downloaded file into your EFSA TSE Reporting Tool folder.
-  - 32-bit, jre-8u221-windows-i586.tar.gz or
-  - 64-bit, jre-8u221-windows-x64.tar.gz
+  ![](images/Picture1.png)
 
-  ![Step 6](images/step6.png)
+8.	Extract the contents of the JRE file using an extraction program (WinRAR, 7zip, etc.)
+  ![](images/Picture2.png)
 
-7. Extract the contents of the file you downloaded using an extraction program (WinRAR, 7zip, etc.)
-  ![Step 7](images/step7.png)
+9.	The extraction process will create a .tar file. Use the extraction program once more on the .tar file and extract its contents
+  ![](images/Picture3.png)
 
-8. Use the extraction program once more on the generated .tar file and extract its contents.
-  ![Step 8](images/step8.png)
+10.	This will generate a folder named `jre1.8.0_221`
 
-9. This will generate a folder named `jre1.8.0_221`
+  ![](images/Picture4.png)
 
-  ![Step 9](images/step9.png)
+11.  You can delete the files named `EFSA-TSE-data-submission-tool-installer-win-64bit.zip`, `jre-8u221-windows-x64.tar.gz` and `jre-8u221-windows-x64.tar`. At the end of the process, your main folder should contain 2 folders (config and jre1.8.0_221), as well as the TSE.exe file: 
 
-10.  You can delete the files named `EFSA-TSE-data-submission-tool-installer-win-64bit.zip`, `jre-8u221-windows-x64.tar.gz` and `jre-8u221-windows-x64.tar`. At the end of the process, your main folder should contain 5 folders (app, config, jre1.8.0_221, logs, temp), as well as the TSE.exe file: 
+  ![](images/Picture5.png)
 
-  ![Step 10](images/step10.png)
-11. If you downloaded the 32-bit version, rename the existing folder to `jre1.8.0_221_x86` and delete the files named `jre-8u221-windows-i586.tar.gz` and `jre-8u221-windows-i586.tar`. At the end of the process, your main folder should contain 5 folders (app, config, jre1.8.0_221_x86, logs, temp), as well as the TSE.exe file: 
+  If you downloaded the 32-bit version, rename the folder to `jre1.8.0_221_x86` and delete the files named `jre-8u221-windows-i586.tar.gz` and `jre-8u221-windows-i586.tar`. At the end of the process, your main folder should contain two folders (config and jre1.8.0_221_x86), as well as the TSE.exe file:
 
-12. Launch the `TSE.exe` to get the latest version of the TSE tool.
+    ![](images/Picture6.png)
+
+12.	Launch the `TSE.exe` to get the latest version of the TSE tool.
 
 ### Find your TSE installation folder
 If you are unsure about
