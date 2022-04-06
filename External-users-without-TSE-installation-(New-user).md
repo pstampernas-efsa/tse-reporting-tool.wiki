@@ -1,8 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# External users without TSE installation (New user)
-
-## Manual Actions  
+#  Manual Actions
 The TSE reporting tool allows countries to submit and edit their surveillance data on TSEs and automatically upload them into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) as XML data files.
 
 We kindly ask the users to follow the instructions below to install the most updated version of the reporting tool.
