@@ -49,7 +49,7 @@ EFSA has released a new installer for the TSE reporting tool for Oracle Java SE.
 
   If you downloaded the 32-bit version, rename the folder to `jre1.8.0_221_x86` and delete the files named `jre-8u221-windows-i586.tar.gz` and `jre-8u221-windows-i586.tar`. At the end of the process, your main folder should contain two folders (config and jre1.8.0_221_x86), as well as the TSE.exe file:
 
-    ![](images/Picture6.png)
+  ![](images/Picture6.png)
 
 12.	Launch the `TSE.exe` to get the latest version of the TSE tool.
 
