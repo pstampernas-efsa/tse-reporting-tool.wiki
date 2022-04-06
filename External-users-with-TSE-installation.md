@@ -24,7 +24,6 @@ EFSA has released a new installer for the TSE reporting tool for Oracle Java SE.
 5. Select **Yes to All**
 
   ![Step 5](images/step5.png)
-
     and the folder should look like:
 
   ![Step 5 final](images/step5final.png)
