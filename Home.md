@@ -8,12 +8,14 @@ The tool allows countries to submit and edit their data and automatically upload
 
 _All the documentation of the TSE reporting tool can be found in this wiki manual that will automatically open in your default internet browser every time you open the TSE data reporting tool. In addition, a manual for data reporting via XML file (for users not using the tool) is available at this [link](https://doi.org/10.2903/sp.efsa.2021.EN-6441)._
 
-## Important Update
+---
+<span>**Important Update**</span>
 
 Due to the new Oracle Technology Network License Agreement for Oracle Java SE, EFSA can no longer distribute the JRE (Java Runtime Environment) with the external installer of the TSE Reporting Tool. Therefore, in order to have your TSE Reporting Tool working properly, we kindly ask you to follow the below instructions to download and extract its new version:
 
 - If you are a new user that has no previous version of the TSE Reporting Tool installed in your computer, please follow the [instructions](External-users-without-TSE-installation-(New-user))
 - If you are a user that has already installed the TSE Reporting Tool (any version) in your computer, please follow the [instructions](External-users-with-the-TSE-tool-already-installed)
+---
 
 Please note that, in order to be able to upload and submit the data to DCF, a data provider account is required. For the registration of new users, your country’s representative to the TSE subgroup of the Zoonoses Monitoring Data Network should send an email to **zoonoses_support@efsa.europa.eu**. If you are already registered and you forgot your password, please write an email to servicedesk@efsa.europa.eu.
 
