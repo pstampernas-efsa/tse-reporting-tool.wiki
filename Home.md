@@ -9,7 +9,7 @@ The tool allows countries to submit and edit their data and automatically upload
 _All the documentation of the TSE reporting tool can be found in this wiki manual that will automatically open in your default internet browser every time you open the TSE data reporting tool. In addition, a manual for data reporting via XML file (for users not using the tool) is available at this [link](https://doi.org/10.2903/sp.efsa.2021.EN-6441)._
 
 ---
-<span style=" font-size: 30px;">**!! Important Update !!**</span>
+## !! Important Update !!
 
 Due to the new Oracle Technology Network License Agreement for Oracle Java SE, EFSA can no longer distribute the JRE (Java Runtime Environment) with the external installer of the TSE Reporting Tool. Therefore, in order to have your TSE Reporting Tool working properly, we kindly ask you to follow the below instructions to download and extract its new version:
 
