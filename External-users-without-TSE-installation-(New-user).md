@@ -59,7 +59,7 @@ We kindly ask the users to follow the instructions below to install the most upd
 
 13.	The program will automatically open at the end of the installation. If the installation is blocked:
   - Please check your internet connection.
-  -	If you use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, please check the proxy configuration, as described [here](https://github.com/pstampernas-efsa/tse-reporting-tool/wiki/ProxyConfiguration). After the proxy configuration is performed, restart from **step 12** by clicking on 'TSE.exe'.
+  -	If you use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, please check the proxy configuration, as described [here](ProxyConfiguration). After the proxy configuration is performed, restart from **step 12** by clicking on 'TSE.exe'.
 
 14.	The program will automatically open at the end of the installation showing the 'Preferences' window as shown below:
 
